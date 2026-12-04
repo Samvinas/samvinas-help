@@ -11,7 +11,9 @@ Ask the panel a question, and see which questions have been chosen.
 - If you can see other people's questions:
   - give a **thumbs-up** to the ones you most want answered;
   - **comment** to add to a question, rather than asking it again.
-- **Withdraw** takes back a question of yours, until it has been chosen.
+- **Withdraw** takes back a question of yours, and you can change its words,
+  until it has been chosen or questions are closed. After that the wording is
+  the organisers', because it is what the panel sees.
 - The **Selected** tab shows the questions that will be put to the panel, in
   order. A tick means it has been answered.
 
