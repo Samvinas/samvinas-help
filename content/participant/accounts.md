@@ -1,0 +1,37 @@
+# Joining with an account
+
+Most sessions need no account: you enter the session code and take part.
+Sometimes the person running a session invites you to join with an account
+instead, usually because the group will keep working together for a while.
+
+## Joining
+
+- Open the invitation link you were sent. The page tells you which session it
+  is for.
+- **Sign in** with Google, or with your email and password. If you have no
+  account yet, enter your email and a password and choose **Create an
+  account**; we send an email to confirm your address, and its link brings you
+  back to the session.
+- Give the **name to show to others**, then **Join the session**.
+
+## Coming back
+
+Choose **Log in** from the menu on the join page. **My sessions** lists the
+sessions you belong to: pick one to go back in. It works on any device, and
+what you add is yours wherever you add it.
+
+## What others can see
+
+The people running the session can see the name you gave and your email
+address, and when you joined and were last there. Other participants do not
+see your email.
+
+## Leaving, and deleting your account
+
+On **My sessions**:
+
+- **Leave** a session (press it twice to confirm). Your name and email are
+  removed from it. What you wrote stays in the session, no longer linked to
+  you.
+- **Delete my account** leaves every session and removes your login. It
+  cannot be undone.

@@ -65,7 +65,8 @@
           "items": [
             "event-info",
             "event-report",
-            "csv-export"
+            "csv-export",
+            "invited-accounts"
           ]
         }
       ]
@@ -99,7 +100,8 @@
         {
           "group": "Event management",
           "items": [
-            "event-info"
+            "event-info",
+            "accounts"
           ]
         }
       ]
@@ -177,6 +179,12 @@
       "name": "Soapbox",
       "mode": "organising",
       "blurb": "Queue up volunteers for short, uninterrupted talks."
+    },
+    {
+      "slug": "panel-questions",
+      "name": "Panel Questions",
+      "mode": "generating",
+      "blurb": "Collect questions for a panel; organisers choose, order and tick them off."
     },
     {
       "slug": "wordcloud",
