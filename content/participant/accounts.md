@@ -23,8 +23,8 @@ what you add is yours wherever you add it.
 ## What others can see
 
 The people running the session can see the name you gave and your email
-address, and when you joined and were last there. Other participants do not
-see your email.
+address, and when you joined and were last there. Other people in the
+session can see the name you chose to show, but not your email.
 
 ## Leaving, and deleting your account
 
@@ -35,3 +35,11 @@ On **My sessions**:
   you.
 - **Delete my account** leaves every session and removes your login. It
   cannot be undone.
+
+## How long your details are kept
+
+Your name and email are removed from a session three months after you were
+last there, as if you had left. If that was your last session and you have
+not signed in for three months, your login is deleted too. The full privacy
+notice is at [app.samvinas.com/privacy.html](https://app.samvinas.com/privacy.html),
+and in the ☰ menu on the join page.
