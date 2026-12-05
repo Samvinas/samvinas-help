@@ -61,6 +61,12 @@
           ]
         },
         {
+          "group": "3D worlds",
+          "items": [
+            "3d-world"
+          ]
+        },
+        {
           "group": "Event management",
           "items": [
             "event-info",
@@ -95,6 +101,12 @@
           "items": [
             "timer",
             "raise-hand"
+          ]
+        },
+        {
+          "group": "3D worlds",
+          "items": [
+            "3d-world"
           ]
         },
         {
