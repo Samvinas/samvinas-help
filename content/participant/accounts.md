@@ -8,18 +8,26 @@ instead, usually because the group will keep working together for a while.
 
 - Open the invitation link you were sent. The page tells you which session it
   is for.
-- **Sign in** with Google, or with your email and password. If you have no
-  account yet, enter your email and a password and choose **Create an
-  account**; we send an email to confirm your address, and its link brings you
-  back to the session.
+- **Sign in** with Google, Microsoft, Apple or GitHub: use whichever you
+  already have. It is the quickest way, and there is no email to wait for. If
+  the session only accepts certain addresses, use the account with the address
+  your invitation was sent to.
+- If you use Apple and it offers **Hide My Email**, choose **Share My Email**
+  instead. A hidden address is a stand-in that a session limited to certain
+  addresses won't recognise.
+- Prefer an email and a password? Choose **Use email and a password
+  instead**. Sign in, or, if you have no account yet, enter your email and a
+  password and choose **Create an account**. We send an email to confirm your
+  address (check your spam folder if it doesn't arrive), and its link brings
+  you back to the session.
 - Open the confirmation email on the **same device and browser** if you can.
   If it opens somewhere else (a phone's mail app, say), the page says your
   address is confirmed and asks you to sign in once more. That is on purpose:
   a sign-in only completes in the browser that started it, so nobody can sign
   you in to an account with a link they made.
-- On a phone, Google sign-in may not work inside another app's built-in
-  browser (Teams, for example). Choose "Open in browser", or use your email
-  and a password.
+- On a phone, signing in with Google, Microsoft or Apple may not work inside
+  another app's built-in browser (Teams, for example). Choose "Open in
+  browser", or use your email and a password.
 - Give the **name to show to others**, then **Join the session**.
 
 ## Coming back
