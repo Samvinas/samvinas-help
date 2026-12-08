@@ -2,6 +2,18 @@
 
 This page assumes you know what you want the session to *do*, and you are looking for guidance on how to configure Samvinas to do it.
 
+## Signing in
+
+Sign in with Google, Microsoft, Apple or GitHub, or with the email and password
+you signed up with. If you have used more than one with the same email address,
+they all lead to the same account.
+
+New to Samvinas? Open the invitation email you were sent (it fills in your
+address), or choose **Sign up with a beta code**. The sign-in buttons are the
+quickest way to create your account. To use an email and a password instead,
+choose **Use email and a password instead**; we send an email to confirm your
+address, so check your spam folder if it doesn't arrive.
+
 ## 1. Create the event
 
 Sign in, choose **New event**, and give your event a name. You will be invited to either start from a blank flow or select one of

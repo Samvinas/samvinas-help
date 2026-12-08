@@ -30,8 +30,14 @@ joined stay in.
 ## What the invited person does
 
 They open the link and are told the session uses accounts. They sign in with
-Google, or with an email and password, or create an account (which asks them
-to confirm their email). They give the name to show, and they are in.
+Google, Microsoft, Apple or GitHub, or choose **Use email and a password
+instead** to sign in or create an account (which asks them to confirm their
+email). They give the name to show, and they are in.
+
+If you limited the link to certain addresses or domains, tell people to sign in
+with the account that has that address. Apple's **Hide My Email** gives a
+stand-in address that won't match, so ask Apple users to choose **Share My
+Email**.
 
 Next time, on any device, they choose **Log in** and land on **My sessions**,
 which lists the sessions they belong to.
