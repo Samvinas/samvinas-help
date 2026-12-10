@@ -26,6 +26,18 @@ split, which is usually the more interesting conversation.
 Value / Doability consumes idea items from an earlier tool — connect its
 **Source** and, if you voted first, filter to the items with enough votes.
 
+## Reading the results: agreement on each dimension
+
+Under each idea, Results shows both averages with their **range**, and says in
+a word how far apart people were: *Value 4.3 (4–5, agreement) · Do-ability 3.0
+(1–5, wide disagreement)*. On the 1–5 scale, a range of 0–1 is **agreement**,
+2 is **some spread**, and 3–4 is **wide disagreement**. Your Data tab has a
+range column for each dimension.
+
+Wide disagreement is worth a conversation before you converge: on value it
+usually means people picture different outcomes; on do-ability, that someone
+knows a constraint (or a shortcut) the others don't.
+
 ## Comments
 
 Each idea keeps its comments as it moves through the flow: the 💬 beside it
