@@ -14,6 +14,14 @@ Tagging consumes any piped items — ideas, actions, clusters — and the
 categories you define are yours to name, so it bends to whatever sort the
 moment needs.
 
+## Comments
+
+Each idea keeps its comments as it moves through the flow: the 💬 beside it
+shows how many, and opens them. Nothing shows unless someone clicks it.
+Comments made in an earlier step (a Brainstorm, say) are still there.
+Switch **Comments** off on the step's Settings tab when you want people to
+focus on the task in hand; you still see any comments that exist.
+
 ## Paper and pen
 
 You need: the items on sticky notes or index cards, masking tape, a fat

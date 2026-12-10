@@ -14,3 +14,8 @@ hands you someone else's idea as a springboard.
 - "Yes, and…" — extend the prompt rather than starting from scratch.
 - Quiet and steady beats loud and fast here; it's designed so everyone
   contributes equally.
+
+## Comments
+
+Press 💬 beside an idea to read what people said about it, or add a comment
+of your own. Nobody's name is shown; yours say *You*.

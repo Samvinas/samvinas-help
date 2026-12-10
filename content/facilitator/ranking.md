@@ -14,6 +14,14 @@ opinion is split.
 Ranking consumes items from any earlier tool — pipe in the finalists from a
 Vote rather than the whole field.
 
+## Comments
+
+Each idea keeps its comments as it moves through the flow: the 💬 beside it
+shows how many, and opens them. Nothing shows unless someone clicks it.
+Comments made in an earlier step (a Brainstorm, say) are still there.
+Switch **Comments** off on the step's Settings tab when you want people to
+focus on the task in hand; you still see any comments that exist.
+
 ## Paper and pen
 
 You need: the shortlisted items written large on a flip chart and numbered, a

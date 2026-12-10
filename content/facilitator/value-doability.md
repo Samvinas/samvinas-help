@@ -26,6 +26,14 @@ split, which is usually the more interesting conversation.
 Value / Doability consumes idea items from an earlier tool — connect its
 **Source** and, if you voted first, filter to the items with enough votes.
 
+## Comments
+
+Each idea keeps its comments as it moves through the flow: the 💬 beside it
+shows how many, and opens them. Nothing shows unless someone clicks it.
+Comments made in an earlier step (a Brainstorm, say) are still there.
+Switch **Comments** off on the step's Settings tab when you want people to
+focus on the task in hand; you still see any comments that exist.
+
 ## Paper and pen
 
 You need: a flip chart with a large 2×2 drawn on it (Doability across the

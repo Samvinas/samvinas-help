@@ -8,6 +8,13 @@ Take a chosen idea and develop it — add detail, reasoning, and sketches.
 - Write in Markdown; use `/sketch` for a quick drawing.
 - You can come back and edit your elaboration later.
 
+## Using what people said
+
+Open an idea to see **What people said** about it: the feedback from PPCO and
+any comments. Use it to make the idea bigger and better: keep what people
+liked, build on its potential, and answer the concerns. **Start from the idea's
+wording** puts the original in the box for you to rework.
+
 ## Tips
 
 - This is where a promising idea becomes a real proposal — be specific.

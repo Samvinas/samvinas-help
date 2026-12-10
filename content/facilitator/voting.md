@@ -17,6 +17,14 @@ number of votes (e.g. only items with two or more votes flow into Value /
 Doability), or take just the **top N by votes** (e.g. the three most-backed
 ideas go on to Elaboration; ties at the cut-off all come through).
 
+## Comments
+
+Each idea keeps its comments as it moves through the flow: the 💬 beside it
+shows how many, and opens them. Nothing shows unless someone clicks it.
+Comments made in an earlier step (a Brainstorm, say) are still there.
+Switch **Comments** off on the step's Settings tab when you want people to
+focus on the task in hand; you still see any comments that exist.
+
 ## Paper and pen
 
 You need: sheets of dot stickers (three to five per person), and the wall of

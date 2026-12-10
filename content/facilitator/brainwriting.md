@@ -17,6 +17,14 @@ Brain Writing produces `idea` items, and can consume them as seed stock —
 connect its **Source** to an earlier tool to start from existing material, and
 pipe its harvest onward like any brainstorm's.
 
+## Comments
+
+Each idea keeps its comments as it moves through the flow: the 💬 beside it
+shows how many, and opens them. Nothing shows unless someone clicks it.
+Comments made in an earlier step (a Brainstorm, say) are still there.
+Switch **Comments** off on the step's Settings tab when you want people to
+focus on the task in hand; you still see any comments that exist.
+
 ## Paper and pen
 
 You need: one A4 sheet per person ruled into a grid — three columns, five or

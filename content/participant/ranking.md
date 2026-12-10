@@ -21,3 +21,8 @@ best when everyone's independent judgement goes in first.
 - Rank on the criterion the facilitator set (impact, feasibility, fit…).
 - Where the group agrees, items settle quickly; where it disagrees, you'll see
   it in the colours — that disagreement is useful, not a problem.
+
+## Comments
+
+Press 💬 beside an idea to read what people said about it, or add a comment
+of your own. Nobody's name is shown; yours say *You*.
