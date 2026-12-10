@@ -21,6 +21,7 @@ is it? The scores plot each idea on a grid.
 Under each idea, the Results list shows both scores with their range, for
 example *Do-ability 3.0 (1–5, wide disagreement)*: the group agreed less on
 that dimension than the dot alone suggests.
+Tap a dot on the chart to see which ideas it is and how far apart people were.
 
 ## Comments
 

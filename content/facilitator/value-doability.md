@@ -34,6 +34,11 @@ a word how far apart people were: *Value 4.3 (4–5, agreement) · Do-ability 3.
 2 is **some spread**, and 3–4 is **wide disagreement**. Your Data tab has a
 range column for each dimension.
 
+On the chart, thin **range bars** run from each idea's lowest to highest score
+on each dimension. Tap or click a dot (or Tab to it and press Enter) to list
+its ideas with their ranges under the chart and highlight their bars. Ideas
+whose dots would overlap share one, labelled with both numbers ("1, 2").
+
 Wide disagreement is worth a conversation before you converge: on value it
 usually means people picture different outcomes; on do-ability, that someone
 knows a constraint (or a shortcut) the others don't.
