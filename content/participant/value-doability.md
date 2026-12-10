@@ -18,6 +18,10 @@ is it? The scores plot each idea on a grid.
   obstacles.
 - **Low value**, wherever it sits, is usually easy to set aside.
 
+Under each idea, the Results list shows both scores with their range, for
+example *Do-ability 3.0 (1–5, wide disagreement)*: the group agreed less on
+that dimension than the dot alone suggests.
+
 ## Comments
 
 Press 💬 beside an idea to read what people said about it, or add a comment
