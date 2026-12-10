@@ -16,6 +16,21 @@ Rich Brainstorm produces `idea` items like any brainstorm; consuming tools
 (Voting, Ranking) show a "more" button, so rich ideas stay readable when you
 converge.
 
+## Comments
+
+Each idea has a 💬 button. People open it to read the idea's comments and add
+their own; the number beside it shows how many there are.
+
+- **Anyone who can add ideas can comment.** At **View**, the comments are read
+  only. You can always comment, and you can delete any comment.
+- **Comments are anonymous, like the ideas.** People see *You* on their own.
+- **An idea keeps its comments as it moves on.** Its copies in later steps
+  share the same thread, so comments made in a Brainstorm are still there in
+  the steps after it.
+- **While the room is diverging, keep comments for building.** "What if it
+  also…?", "This would pair well with #12". *Delay judgment*: save evaluation
+  for a later, converging step.
+
 ## Paper and pen
 
 You need: A5 sheets or large index cards, fat markers and fine pens, and
