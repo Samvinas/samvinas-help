@@ -30,6 +30,13 @@ step's **Settings** tab, under *How people sort*:
   their names. The room can then refine them together.
 - **Later steps receive the groups by name, plus any cards still in the pile.**
   Pipe the step into Voting to vote on the themes.
+- **Send the ideas in chosen groups on to another step.** On the receiving step's
+  **Basics** tab, click the 🔍 filter for Group Sort and, under *What to pass on*,
+  choose **The ideas in these groups**, then tick one or more groups, or *All
+  groups*. The next step then gets those ideas, not the group names: put the
+  "Funding" group into Voting, say, or into Value/Doability. Each idea keeps its
+  group, so a **Breakout Groups** step can give each group its own room (choose
+  *One room per group* under Divide).
 - **Clear the board…** on the Data tab puts every card back in the pile and
   deletes the groups.
 
@@ -66,6 +73,13 @@ step's **Settings** tab, under *How people sort*:
   vote on the themes. Nothing passes on until you finalise, and renaming a group
   afterwards keeps any votes on it. **Reopen** takes the groups back out of
   later steps, so do it before anyone votes.
+- **Send the ideas in chosen groups on to another step.** Once the groups are final,
+  click the 🔍 filter for Group Sort on the receiving step's **Basics** tab and, under *What to pass on*,
+  choose **The ideas in these groups**, then tick one or more groups, or *All
+  groups*. The next step then gets those ideas, not the group names: put the
+  "Funding" group into Voting, say, or into Value/Doability. Each idea keeps its
+  group, so a **Breakout Groups** step can give each group its own room (choose
+  *One room per group* under Divide).
 
 ## Samvinas AI
 
