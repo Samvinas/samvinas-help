@@ -87,7 +87,7 @@ pipe into Group Sort, and only the ideas the room actually backed get sorted —
 so eighty ideas become the fifteen worth arranging.
 
 Click a filter row (in **⚙ → Basics → Filters**) to open it. There are five
-kinds of filter, and they stack — an item has to satisfy *all* of the ones you
+kinds of filter (six from a Group Sort), and they stack — an item has to satisfy *all* of the ones you
 set to come through:
 
 ![The filter dialog for a pipe from Voting. Minimum votes is set to 2. Below it: Maximum votes, a Sequence range with From and To boxes, "Contains any of these words" for comma-separated text matching, and "Only items tagged" for filtering by tag. Cancel, Clear All and Save buttons sit at the foot.](/assets/images/screenshots/pipe-filter-editor.png)
@@ -107,6 +107,10 @@ set to come through:
 - **Only items tagged** — the fan-out filter. One Tagged Brainstorm can feed
   several downstream tools, each taking a different bucket: *Helps* into one
   view, *Hinders* into another. Leave it empty for all tags.
+- **What to pass on** (only when the source is a [Group Sort](/facilitator/group-sort.html))
+  — the groups themselves, one item per group, or **the ideas in the groups you
+  tick**. Send the "Funding" group into Voting, say; each idea keeps its group, so
+  **Breakout Groups** can give each group its own room.
 
 Anything you can set, you can loosen. **Clear All** returns the pipe to passing
 everything.
@@ -155,6 +159,12 @@ Press **Focus** on a tool to make it the live step; everyone's screen follows.
 
 Participants tap the **?** in the tool header for that tool's own help page —
 the participant half of this site.
+
+Watching the participant view yourself (on a second screen, a phone, or inside
+the 3D world)? When you're signed in, a **⚙ Step settings** gear sits right of
+the **?**. It opens that step's settings where you are, so you can change
+something you've just noticed without going back to the facilitator page.
+Participants don't see it.
 
 For small groups, add **Breakout Groups**: each group becomes its own
 mini-event with a slice of the items (or the whole set), and **Gather Results**
