@@ -20,6 +20,21 @@ Brainstorm produces `idea` items. Any downstream tool can consume them — add t
 next tool and connect its **Source** to this one, optionally filtering by votes
 or sequence range.
 
+## Comments
+
+Each idea has a 💬 button. People open it to read the idea's comments and add
+their own; the number beside it shows how many there are.
+
+- **Anyone who can add ideas can comment.** At **View**, the comments are read
+  only. You can always comment, and you can delete any comment.
+- **Comments are anonymous, like the ideas.** People see *You* on their own.
+- **An idea keeps its comments as it moves on.** Its copies in later steps
+  share the same thread, so comments made in a Brainstorm are still there in
+  the steps after it.
+- **While the room is diverging, keep comments for building.** "What if it
+  also…?", "This would pair well with #12". *Delay judgment*: save evaluation
+  for a later, converging step.
+
 ## AI suggestions
 
 Switch on **AI suggestions** on the step's Settings tab to give each person a

@@ -26,6 +26,12 @@ If your facilitator has switched on AI suggestions, you'll see a tray marked
   the list marked as AI-assisted. The rest stay private: dismiss them with ×,
   or **Dismiss all**. **Hide suggestions** folds the tray away.
 
+## Comments
+
+Press 💬 on an idea to read its comments or add one. Use them to build on
+the idea: add a twist, ask a question, connect it to another. Your own
+comments say *You*; you can edit or delete them. Nobody's name is shown.
+
 ## Ground rules for great ideas
 
 This is the **divergent** part of the process, where we widen the field of
