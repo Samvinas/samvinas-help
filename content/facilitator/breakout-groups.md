@@ -10,6 +10,11 @@ can gather every group's results back to the parent event.
 - Set the number of groups and build the group template — the sequence of
   tools each group works through.
 - Choose how items are divided: a slice each, or the full set to every group.
+- **One room per group.** Sort the ideas in a [Group Sort](/facilitator/group-sort.html)
+  first and pipe it here, picking the groups with the 🔍 filter on this step's
+  **Basics** tab (*The ideas in these groups*). Divide then offers **One room per group**: each group becomes
+  a room with its ideas, named after the group. Everyone has seen and adjusted
+  the groups on the Group Sort board before the rooms are made.
 - While groups work, add an [Instructions](/facilitator/instructions.html)
   tool to give them standing guidance; use a group's **Edit** button if one
   needs a different flow. The parent **Timer** stays visible inside groups.
