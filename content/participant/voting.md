@@ -27,3 +27,8 @@ vote honest and the group's thinking diverse.
 - Spread your votes or concentrate them; it's your call.
 - There are no wrong votes. This is a quick read of the room, not the final
   decision.
+
+## Comments
+
+Press 💬 beside an idea to read what people said about it, or add a comment
+of your own. Nobody's name is shown; yours say *You*.

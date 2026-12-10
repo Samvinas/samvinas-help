@@ -18,6 +18,29 @@ Elaboration consumes `idea` items from any upstream tool; the developed
 write-ups — Markdown and sketches — are what you export and carry beyond the
 event.
 
+## Refining an idea after PPCO
+
+Put Elaboration after a **PPCO** step to turn feedback into a better idea.
+Each idea's screen shows **What people said** above the editor: the PPCO
+feedback (Pluses, Potentials, Concerns with their Overcomes, in that step's own
+labels) from every PPCO step the idea went through, and its comments. People
+can fold it away while they write.
+
+- **Start from the idea's wording** puts the original idea in the editor, so
+  people build on it rather than starting from a blank page.
+- The list shows how much feedback each idea has, so groups can start with the
+  ideas that have the most to work with.
+- A useful prompt: *"Keep the Pluses, use the Potentials, and answer the
+  Concerns."*
+
+## Comments
+
+Each idea keeps its comments as it moves through the flow: the 💬 beside it
+shows how many, and opens them. Nothing shows unless someone clicks it.
+Comments made in an earlier step (a Brainstorm, say) are still there.
+Switch **Comments** off on the step's Settings tab when you want people to
+focus on the task in hand; you still see any comments that exist.
+
 ## Paper and pen
 
 You need: one flip-chart sheet per shortlisted idea, fat markers, and wall

@@ -17,3 +17,8 @@ is it? The scores plot each idea on a grid.
 - **High value, low doability** — big bets, worth it if you can tackle the
   obstacles.
 - **Low value**, wherever it sits, is usually easy to set aside.
+
+## Comments
+
+Press 💬 beside an idea to read what people said about it, or add a comment
+of your own. Nobody's name is shown; yours say *You*.

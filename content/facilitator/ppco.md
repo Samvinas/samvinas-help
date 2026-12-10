@@ -28,6 +28,15 @@ PPCO consumes `idea` items and its developed ideas flow downstream — pipe it
 into [Voting](/facilitator/voting.html) or
 [Ranking](/facilitator/ranking.html) to choose again with clearer eyes.
 
+## Comments
+
+Each idea keeps its comments as it moves through the flow: the list shows
+"💬 2" beside an idea's feedback, and the 💬 on the idea's own screen opens
+them. Nothing shows unless someone clicks it.
+Comments made in an earlier step (a Brainstorm, say) are still there.
+Switch **Comments** off on the step's Settings tab when you want people to
+focus on the task in hand; you still see any comments that exist.
+
 ## Paper and pen
 
 You need: a flip-chart sheet per idea, fat markers, sticky notes, and wall space.

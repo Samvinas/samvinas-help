@@ -31,3 +31,8 @@ without overcomes are just complaints; this tool asks you for both.
 
 > Your event may use different section names — the flow is the same:
 > appreciate, imagine, question, answer.
+
+## Comments
+
+Open an idea and press 💬 to read what people said about it, or add a comment
+of your own. Nobody's name is shown; yours say *You*.

@@ -31,6 +31,8 @@ their own; the number beside it shows how many there are.
 - **An idea keeps its comments as it moves on.** Its copies in later steps
   share the same thread, so comments made in a Brainstorm are still there in
   the steps after it.
+- **Switch them off** with **Comments** on the step's Settings tab when you
+  want new, separate ideas rather than threads on existing ones.
 - **While the room is diverging, keep comments for building.** "What if it
   also…?", "This would pair well with #12". *Delay judgment*: save evaluation
   for a later, converging step.
