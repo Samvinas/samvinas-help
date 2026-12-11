@@ -28,22 +28,19 @@ Value / Doability consumes idea items from an earlier tool — connect its
 
 ## Reading the results: agreement on each dimension
 
-Under each idea, Results shows both averages with their **range**, and says in
-a word how far apart people were: *Value 4.3 (4–5, agreement) · Do-ability 3.0
-(1–5, wide disagreement)*. The numbers in brackets are the lowest and highest
-scores. The word comes from how spread out the scores typically are (the
-standard deviation), not from the range, so one person at the far end doesn't
-make a mostly agreeing group read as "wide disagreement". It uses the same
-cut-offs as the dot colours: blue is **agreement**, yellow **some spread**,
-red **wide disagreement**, and each dot takes the colour of its more divided
-dimension. Your Data tab has a range column for each dimension.
+Under each idea, Results shows both averages with their **range** and where
+most people landed: *Value 3.8 (1–5; 9 of 11 gave 4–5) · Do-ability 3.1 (2–5;
+8 of 11 gave 2–3)*. The range shows the extremes; the count shows whether the
+group mostly agrees despite them. "All 5 gave 4–5" means nobody strayed. Your
+Data tab has the same for each dimension.
 
-On the chart, thin **range bars** run from each idea's lowest to highest score
-on each dimension. Tap or click a dot (or Tab to it and press Enter) to list
-its ideas with their ranges under the chart and highlight their bars. Ideas
-whose dots would overlap share one, labelled with both numbers ("1, 2").
+The dot colours show the typical spread (blue close, yellow some, red wide),
+taking each idea's more divided dimension. Tap or click a dot (or Tab to it and
+press Enter) to list its ideas under the chart and show their **range bars**,
+from the lowest to the highest score on each dimension. Ideas whose dots would
+overlap share one, labelled with both numbers ("1, 2").
 
-Wide disagreement is worth a conversation before you converge: on value it
+A wide range with a small core is worth a conversation before you converge: on value it
 usually means people picture different outcomes; on do-ability, that someone
 knows a constraint (or a shortcut) the others don't.
 

@@ -18,10 +18,9 @@ is it? The scores plot each idea on a grid.
   obstacles.
 - **Low value**, wherever it sits, is usually easy to set aside.
 
-Under each idea, the Results list shows both scores with their range, for
-example *Do-ability 3.0 (1–5, wide disagreement)*: the group agreed less on
-that dimension than the dot alone suggests.
-Tap a dot on the chart to see which ideas it is and how far apart people were.
+Under each idea, the Results list shows both scores with their range and where
+most people landed, for example *Value 3.8 (1–5; 9 of 11 gave 4–5)*. Tap a dot
+on the chart to see its ideas and their range bars.
 
 ## Comments
 
