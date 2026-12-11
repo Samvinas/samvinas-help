@@ -30,9 +30,13 @@ Value / Doability consumes idea items from an earlier tool — connect its
 
 Under each idea, Results shows both averages with their **range**, and says in
 a word how far apart people were: *Value 4.3 (4–5, agreement) · Do-ability 3.0
-(1–5, wide disagreement)*. On the 1–5 scale, a range of 0–1 is **agreement**,
-2 is **some spread**, and 3–4 is **wide disagreement**. Your Data tab has a
-range column for each dimension.
+(1–5, wide disagreement)*. The numbers in brackets are the lowest and highest
+scores. The word comes from how spread out the scores typically are (the
+standard deviation), not from the range, so one person at the far end doesn't
+make a mostly agreeing group read as "wide disagreement". It uses the same
+cut-offs as the dot colours: blue is **agreement**, yellow **some spread**,
+red **wide disagreement**, and each dot takes the colour of its more divided
+dimension. Your Data tab has a range column for each dimension.
 
 On the chart, thin **range bars** run from each idea's lowest to highest score
 on each dimension. Tap or click a dot (or Tab to it and press Enter) to list
