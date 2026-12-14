@@ -19,6 +19,9 @@ address, so check your spam folder if it doesn't arrive.
 Sign in, choose **New event**, and give your event a name. You will be invited to either start from a blank flow or select one of
 your saved templates. If this is the first time using the system, or you have never saved a previous event as a template, you will only have the blank event as an option.
 
+When you select a template, its guidance appears under the list: what it's for, when to use it, any links, and the
+notes its author left on each step. Read it before you choose **Create**.
+
 Every event receives a randomly generated five-character **join code** and a QR code. Participants join the event by either entering the code, or snapping the QR code. This is important because it means that your colleagues need neither an account nor an app.
 
 ## 2. Build the flow
@@ -179,6 +182,21 @@ brings their work back into the main flow for the next step.
 
 Export reflects what is on screen, filters included — so what you export is
 what the room actually worked on.
+
+## 8. Save it as a template
+
+Built a flow you'll want again? Open the event's **⋯** menu and choose **Save as template**. Give it a name, then
+tell whoever uses it next what it's for:
+
+- **What it's for**: the problem this sequence solves.
+- **When to use it**: for example, "after choosing an idea, before committing money to it".
+- **Links**: one per line, a label and then the address (a Guru card, a method write-up).
+
+All three are optional, but they are what people read when they choose a template for a new event or add one to
+a flow, so a sentence or two saves the next facilitator guessing. You can change them later under **Templates**,
+where you can also add a note to each step ("Give it eight minutes").
+
+Items and participants' data are never saved in a template: only the tools, their settings and how they connect.
 
 ---
 
