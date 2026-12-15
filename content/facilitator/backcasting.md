@@ -11,34 +11,44 @@ to the goal. An **organising** tool: it sequences without cutting anything.
   brainstorm — "In order to have achieved this, what must have happened?" —
   and optionally tidy the steps with Voting or Group Sort.
 - Pipe those steps into Backcasting. In its settings, paste the **desired
-  future state** (it shows as the anchor at the top) and set the number of
-  time blocks if ten isn't right.
+  future state** (it shows at the top of the board) and, if four isn't
+  right, change **Columns to start with**.
+- The board runs from **Today** on the left to **Goal achieved** on the
+  right, with the columns in between. Give each column a name by typing in
+  the box at its top ("This term", "Year 2" …). An empty column can be
+  removed with its ×.
 - Work through the steps with the whole group. A good prompt: "What are the
-  immediate antecedents of the future state?" — those go in block 9. Then
-  work back. Anyone can place or move any step, and everyone sees the board
-  update live. Steps not yet placed wait in a pool.
-- **On a laptop or a projected screen**, the pool sits beside the blocks
-  (0 = earliest, 9 = just before the future). **Drag a step** onto a block.
-  Without a mouse, press the step's **Move** button, then **Put it here** on
-  the block you want.
-- **A step can be in more than one block** (a check-in that recurs, say).
-  Pick up a step that's already placed: a dashed **copy** of it appears at
-  the top of the pool. Drag the copy (or press it, then **Put a copy here**)
-  to another block. The step then shows in both, marked "In 2 blocks", with
-  one set of comments.
-- **On a phone**, the blocks stack one under another. Each step has a
-  **Block** menu: **Move to** a block, or **Also put a copy in** another.
-  You can also press and hold a step for a moment, then drag it to another
-  block.
+  immediate antecedents of the future state?" Those go in the column
+  nearest Goal achieved. Then work back. Everyone sees the board change live.
+- **On a laptop or a projected screen**, drag a step from **Not yet placed**
+  into a column. Without a mouse, press the step's **Move** button, then
+  **Put it here** on the column you want.
+- **Need a column that isn't there?** Drop a step on the grey bar between
+  two columns and a new column appears there, holding the step. Pressing a
+  bar adds an empty column.
+- **A step can be in more than one column.** Pick up a step that's already
+  placed: a dashed **copy** of it appears at the top of Not yet placed. Drag
+  the copy (or press it, then **Put a copy here**) into another column. The
+  step then shows in both, marked "In 2 columns".
+- **💬** opens a step's comments; **⋯** lets you edit its wording. The
+  **+** button in the corner adds a new step: it goes into the brainstorm
+  the steps came from, and appears in Not yet placed.
+- **On a phone**, the columns stack between Today and Goal achieved. Each
+  step has a menu: **Move to** a column, **Also put a copy in** another,
+  or into a new column at the end. You can also press and hold a step for a
+  moment, then drag it.
+- **Who can do what:** in the step's settings, **Edit** (the default) lets
+  everyone place steps, name and add columns, and add and edit steps.
+  **View** lets them watch while you work.
 
 ![The Backcasting board on a laptop: the future state "In three years, this is how we work" at the top, an empty "Not yet placed" pool on the left, and four numbered blocks from 0 "earliest" to 3 "nearest the future". "Check in with the sponsor" appears in both block 1 and block 3, with a dotted edge and the words "In 2 blocks". Each step has a Move button.](/assets/images/screenshots/backcasting-board.png)
 
-Because each step is tagged with its block (a step in two blocks carries
-both), you can **pipe a single block onward**: send all the "0" steps into a [Sign Up](/facilitator/signup.html)
-tool to find owners, or the "5" steps into
+Because each step remembers its column (a step in two columns remembers
+both), you can **pipe a single column onward**: send the steps in the first column into a [Sign Up](/facilitator/signup.html)
+tool to find owners, or one column's steps into
 [Elaboration](/facilitator/elaboration.html) to flesh them out — add the
-downstream tool, pipe from Backcasting, and pick the block in the pipe's
-filter.
+downstream tool, pipe from Backcasting, and tick the column's name under
+"Only items tagged" in the pipe's filter.
 
 ## Paper and pen
 
