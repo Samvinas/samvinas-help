@@ -15,15 +15,26 @@ to the goal. An **organising** tool: it sequences without cutting anything.
   time blocks if ten isn't right.
 - Work through the steps with the whole group. A good prompt: "What are the
   immediate antecedents of the future state?" — those go in block 9. Then
-  work back. Each step has a dropdown (0 = earliest, 9 = just before the
-  future, or "–" to leave it unplaced); anyone can set or change any step,
-  and everyone sees the board update live. Unplaced steps sit in a pool at
-  the top.
+  work back. Anyone can place or move any step, and everyone sees the board
+  update live. Steps not yet placed wait in a pool.
+- **On a laptop or a projected screen**, the pool sits beside the blocks
+  (0 = earliest, 9 = just before the future). **Drag a step** onto a block.
+  Without a mouse, press the step's **Move** button, then **Put it here** on
+  the block you want.
+- **A step can be in more than one block** (a check-in that recurs, say).
+  Pick up a step that's already placed: a dashed **copy** of it appears at
+  the top of the pool. Drag the copy (or press it, then **Put a copy here**)
+  to another block. The step then shows in both, marked "In 2 blocks", with
+  one set of comments.
+- **On a phone**, the blocks stack one under another. Each step has a
+  **Block** menu: **Move to** a block, or **Also put a copy in** another.
+  You can also press and hold a step for a moment, then drag it to another
+  block.
 
-![The Backcasting board: four numbered blocks left to right, labelled 0 "earliest" through 3 "nearest the future", each holding one step. Reading right to left gives the working-backwards order; reading left to right gives the plan.](/assets/images/screenshots/backcasting-board.png)
+![The Backcasting board on a laptop: the future state "In three years, this is how we work" at the top, an empty "Not yet placed" pool on the left, and four numbered blocks from 0 "earliest" to 3 "nearest the future". "Check in with the sponsor" appears in both block 1 and block 3, with a dotted edge and the words "In 2 blocks". Each step has a Move button.](/assets/images/screenshots/backcasting-board.png)
 
-Because each step is tagged with its block, you can **pipe a single block
-onward**: send all the "0" steps into a [Sign Up](/facilitator/signup.html)
+Because each step is tagged with its block (a step in two blocks carries
+both), you can **pipe a single block onward**: send all the "0" steps into a [Sign Up](/facilitator/signup.html)
 tool to find owners, or the "5" steps into
 [Elaboration](/facilitator/elaboration.html) to flesh them out — add the
 downstream tool, pipe from Backcasting, and pick the block in the pipe's
