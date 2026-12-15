@@ -41,7 +41,7 @@ to the goal. An **organising** tool: it sequences without cutting anything.
   everyone place steps, name and add columns, and add and edit steps.
   **View** lets them watch while you work.
 
-![The Backcasting board on a laptop: the future state "In three years, this is how we work" at the top, an empty "Not yet placed" pool on the left, and four numbered blocks from 0 "earliest" to 3 "nearest the future". "Check in with the sponsor" appears in both block 1 and block 3, with a dotted edge and the words "In 2 blocks". Each step has a Move button.](/assets/images/screenshots/backcasting-board.png)
+![The Backcasting board on a laptop: the desired future state "In three years, this is how we work" at the top; an empty "Not yet placed" list on the left; a dark "Today" bar with vertical text; then columns named This term, Next term, Next year and Year three, separated by thin grey bars. "Check in with the sponsor" appears in both This term and Next year, with a dotted edge and the words "In 2 columns". Each step has Move, comment and options buttons along its bottom; a round + button sits in the corner. The board scrolls sideways to the last column and the Goal achieved bar.](/assets/images/screenshots/backcasting-board.png)
 
 Because each step remembers its column (a step in two columns remembers
 both), you can **pipe a single column onward**: send the steps in the first column into a [Sign Up](/facilitator/signup.html)
