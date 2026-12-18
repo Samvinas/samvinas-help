@@ -150,9 +150,11 @@ Two things worth setting before people arrive:
 - **Visibility** — new tools stay hidden until you reveal them, so the room
   sees one step at a time.
 - **Who can change what** — each tool's **Settings** tab has *Everyone can:
-  View · Add · Edit · Delete*. New tools start at **Add**: people add their
-  own and can fix or remove their own. **Edit** lets everyone improve and
-  merge anyone's ideas; **Delete** lets them remove anyone's too (it goes to
+  View · Add · Edit · Delete*. Idea tools (Brainstorm, Group Sort, PPCO,
+  Elaboration and the like) start at **Edit**, like a wall of sticky notes:
+  everyone can improve and merge anyone's ideas. **Add** keeps people to
+  their own: they add, and fix or remove what they wrote. Voting, ranking and
+  scoring stay personal whatever you choose; **Delete** lets them remove anyone's too (it goes to
   the trash, with Undo). **View** freezes the tool without hiding what is
   already there.
 
@@ -196,7 +198,11 @@ All three are optional, but they are what people read when they choose a templat
 a flow, so a sentence or two saves the next facilitator guessing. You can change them later under **Templates**,
 where you can also add a note to each step ("Give it eight minutes").
 
-Items and participants' data are never saved in a template: only the tools, their settings and how they connect.
+Items and participants' data are never saved in a template: only the tools, their settings, who can change what
+in each step, and how they connect. So a template can arrive with its brainstorm open to everyone and its vote
+personal.
+
+When you add steps to an event, the **Add** dialog opens on **Templates**; choose **Tools** for a single step.
 
 ---
 
