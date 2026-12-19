@@ -31,8 +31,8 @@ into [Voting](/facilitator/voting.html) or
 ## Comments
 
 Each idea keeps its comments as it moves through the flow: the list shows
-"💬 2" beside an idea's feedback, and the 💬 on the idea's own screen opens
-them. Nothing shows unless someone clicks it.
+"💬 2" beside an idea's feedback, and **💬 Comments** on the idea's own screen
+opens them.
 Comments made in an earlier step (a Brainstorm, say) are still there.
 Switch **Comments** off on the step's Settings tab when you want people to
 focus on the task in hand; you still see any comments that exist.

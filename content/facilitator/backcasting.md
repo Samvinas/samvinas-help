@@ -30,7 +30,7 @@ to the goal. An **organising** tool: it sequences without cutting anything.
   placed: a dashed **copy** of it appears at the top of Not yet placed. Drag
   the copy (or press it, then **Put a copy here**) into another column. The
   step then shows in both, marked "In 2 columns".
-- **💬** opens a step's comments; **⋯** lets you edit its wording. The
+- **Click a step's text** to open it, with its comments; **⋯** lets you edit its wording. The
   **+** button in the corner adds a new step: it goes into the brainstorm
   the steps came from, and appears in Not yet placed.
 - **On a phone**, the columns stack between Today and Goal achieved. Each

@@ -11,7 +11,7 @@ Like Brainstorm, but you can format your ideas and even sketch them.
 
 ## Comments
 
-Press 💬 on an idea to read its comments or add one. Use them to build on
+Press **💬 Comments** on an idea to read its comments or add one. Use them to build on
 the idea: add a twist, ask a question, connect it to another. Your own
 comments say *You*; you can edit or delete them. Nobody's name is shown.
 

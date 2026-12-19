@@ -202,7 +202,7 @@ Items and participants' data are never saved in a template: only the tools, thei
 in each step, and how they connect. So a template can arrive with its brainstorm open to everyone and its vote
 personal.
 
-When you add steps to an event, the **Add** dialog opens on **Templates**; choose **Tools** for a single step.
+When you add steps to an event, the **Add** dialog opens on **Templates**; choose **Tools** for a single step. While you are building a template (Admin → Templates), it opens on **Tools**, since there you are adding steps.
 
 ---
 

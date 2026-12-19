@@ -18,8 +18,8 @@ converge.
 
 ## Comments
 
-Each idea has a 💬 button. People open it to read the idea's comments and add
-their own; the number beside it shows how many there are.
+Each idea has a **💬 Comments** button. People open it to read the idea's
+comments and add their own.
 
 - **Anyone who can add ideas can comment.** At **View**, the comments are read
   only. You can always comment, and you can delete any comment.

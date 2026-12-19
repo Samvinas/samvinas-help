@@ -30,5 +30,6 @@ vote honest and the group's thinking diverse.
 
 ## Comments
 
-Press 💬 beside an idea to read what people said about it, or add a comment
-of your own. Nobody's name is shown; yours say *You*.
+Press the star to vote. Click an idea's text (it has a faint border) to open it. Its comments are
+listed there; press **Add a comment** to add your own. Nobody's name is shown;
+yours say *You*.

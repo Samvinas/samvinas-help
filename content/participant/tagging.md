@@ -21,5 +21,6 @@ makes the group's tagging worth discussing.
 
 ## Comments
 
-Press 💬 beside an idea to read what people said about it, or add a comment
-of your own. Nobody's name is shown; yours say *You*.
+Click an idea's text (it has a faint border) to open it. Its comments are
+listed there; press **Add a comment** to add your own. Nobody's name is shown;
+yours say *You*.
