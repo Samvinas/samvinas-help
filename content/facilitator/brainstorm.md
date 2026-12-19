@@ -58,8 +58,13 @@ each group has **+ Add an idea**, which adds one with that tag. Each person's
 choice is their own. In the step's settings, **Start grouped by tag** sets where
 everyone starts, and **Suggested tags** (comma-separated) puts those tags first:
 they're offered when people tag an idea, and each has a group from the start,
-so you can lay out the piles before anyone writes, as with Tagged
-Brainstorming's buckets. Voting has the same switch and setting.
+so you can lay out the piles before anyone writes. Voting has the same switch
+and setting.
+
+**Tagged Brainstorming**, in Add, is a Brainstorm set up this way: it starts
+By tag, with *Helps* and *Hinders* as suggested tags. Change them in the step's
+settings to the piles you want (pros/cons, risks by theme, questions for each
+panel).
 
 ## AI suggestions
 
