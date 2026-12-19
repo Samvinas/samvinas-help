@@ -1,5 +1,9 @@
 # Tagged Brainstorming — for facilitators
 
+> **Since December 2026** adding Tagged Brainstorming gives you a Brainstorm
+> step that starts grouped by tag: see [Brainstorm → By tag](brainstorm.html#by-tag).
+> This page describes the older buckets tool. Steps made with it keep working.
+
 Tagged Brainstorming is a brainstorm with labelled buckets built in:
 participants generate ideas *straight into* the category each idea belongs to,
 instead of sorting a flat list afterwards. **Divergent**, with the sorting

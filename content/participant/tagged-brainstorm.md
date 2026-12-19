@@ -1,5 +1,9 @@
 # Tagged Brainstorming
 
+> If your step shows a **List / By tag** switch, it's the newer kind: see
+> [Brainstorm → By tag](brainstorm.html#by-tag). This page is for the older
+> buckets version.
+
 This is a brainstorm with labelled buckets — instead of one long list, your
 ideas go straight into the category they belong to (for example *Helps* and
 *Hinders*).
