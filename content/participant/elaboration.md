@@ -6,7 +6,10 @@ Take a chosen idea and develop it — add detail, reasoning, and sketches.
 
 - Pick an item and open it to elaborate.
 - Write in Markdown; use `/sketch` for a quick drawing.
-- You can come back and edit your elaboration later.
+- You can come back and edit your elaboration later, or delete it from its
+  **⋯**.
+- When the facilitator opens the step to editing, the **⋯** on someone else's
+  elaboration lets you improve it too.
 
 ## Using what people said
 
