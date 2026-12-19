@@ -8,6 +8,8 @@ hands you someone else's idea as a springboard.
 - Read the provocation you're given and add an idea that builds on it.
 - You'll be handed different starting points as you go, so everyone's thinking
   cross-pollinates.
+- The ideas you've added for the provocation on screen are listed under it.
+  Use the **⋯** beside one to edit or delete it. Only you see this list.
 
 ## Tips
 

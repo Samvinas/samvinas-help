@@ -12,6 +12,9 @@ ideas go straight into the category they belong to (for example *Helps* and
   ideas can be re-filed later, by anyone, using the selector on the item.
 - Keep moving between buckets: reading one category often sparks ideas for
   another.
+- Use the **⋯** on your own idea to edit or delete it. When the facilitator
+  opens the step up, you can improve (or remove) anyone's ideas too, as you
+  would on a wall of sticky notes.
 
 ## The usual brainstorm rules still apply
 

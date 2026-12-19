@@ -21,6 +21,9 @@ own idea, and about the others.
     *"How might we…?"* A question invites an answer; a verdict doesn't.
 - When you see a concern you can answer, add an **Overcome** under it — a
   concrete way of dealing with that specific worry.
+- Changed your mind? Use the **⋯** beside your own entry to edit it, move it
+  to another section or idea, or delete it. If the facilitator has opened the
+  step to editing, you can improve anyone's entries the same way.
 
 ## Why this order
 
