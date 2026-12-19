@@ -38,6 +38,18 @@ count, so it stays easy to read.
   also…?", "This would pair well with #12". *Delay judgment*: save evaluation
   for a later, converging step.
 
+## Tags and tag colours
+
+Anyone can tag an idea: open it, and add words under **Tags** (single words,
+comma-separated). Tags show along the bottom of the idea in every step, and a
+pipe can pass on only the ideas with a tag (the pipe's filter lists the tags
+the ideas carry).
+
+To colour ideas, give a tag a colour in **Event settings → Style → Tag
+colours**, e.g. Amber = *urgent*. Every idea tagged *#urgent* turns amber, in
+every step; the word always shows with the colour, so nobody relies on colour
+alone. (Ideas coloured the older way, from ⋯ → Colour, keep their colour.)
+
 ## AI suggestions
 
 Switch on **AI suggestions** on the step's Settings tab to give each person a

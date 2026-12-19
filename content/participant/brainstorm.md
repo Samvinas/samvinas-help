@@ -33,6 +33,14 @@ listed there, and **Add a comment** adds one. Use them to build on
 the idea: add a twist, ask a question, connect it to another. Your own
 comments say *You*; you can edit or delete them. Nobody's name is shown.
 
+## Tags
+
+Open an idea and add tags under **Tags**: single words, separated by commas
+(*cost, quick-win*). Tags already used in the event are one tap away. An idea's
+tags show along its bottom, and anyone can add or remove them, as on a wall of
+sticky notes. Your facilitator may give a tag a colour: ideas with that tag
+take the colour, and the word always shows with it.
+
 ## Ground rules for great ideas
 
 This is the **divergent** part of the process, where we widen the field of
