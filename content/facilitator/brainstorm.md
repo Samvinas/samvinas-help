@@ -50,6 +50,17 @@ colours**, e.g. Amber = *urgent*. Every idea tagged *#urgent* turns amber, in
 every step; the word always shows with the colour, so nobody relies on colour
 alone. (Ideas coloured the older way, from ⋯ → Colour, keep their colour.)
 
+### By tag
+
+Everyone has a **List / By tag** switch above the ideas; By tag groups them
+under their tags (an idea with two tags is in both groups), and in Brainstorm
+each group has **+ Add an idea**, which adds one with that tag. Each person's
+choice is their own. In the step's settings, **Start grouped by tag** sets where
+everyone starts, and **Suggested tags** (comma-separated) puts those tags first:
+they're offered when people tag an idea, and each has a group from the start,
+so you can lay out the piles before anyone writes, as with Tagged
+Brainstorming's buckets. Voting has the same switch and setting.
+
 ## AI suggestions
 
 Switch on **AI suggestions** on the step's Settings tab to give each person a

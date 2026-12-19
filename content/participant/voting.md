@@ -28,6 +28,11 @@ vote honest and the group's thinking diverse.
 - There are no wrong votes. This is a quick read of the room, not the final
   decision.
 
+## By tag
+
+**List / By tag**, above the ideas, groups them under their tags. An idea with
+two tags shows in both groups; a vote on either counts once.
+
 ## Comments
 
 Press the star to vote. Click an idea's text (it has a faint border) to open it. Its comments are
