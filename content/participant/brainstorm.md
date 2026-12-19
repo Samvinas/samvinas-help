@@ -32,14 +32,17 @@ Click an idea's text (it has a faint border) to open it: its comments are
 listed there, and **Add a comment** adds one. Use them to build on
 the idea: add a twist, ask a question, connect it to another. Your own
 comments say *You*; you can edit or delete them. Nobody's name is shown.
+Close the card with **×** in its corner, or press Esc.
 
 ## Tags
 
-Open an idea and add tags under **Tags**: single words, separated by commas
-(*cost, quick-win*). Tags already used in the event are one tap away. An idea's
+Open an idea and add tags under **Tags**, at the bottom of its card: single
+words, separated by commas (*cost, quick-win*). A comma or Enter adds them (so
+does **+**). Tags already used in the event are one tap away. An idea's
 tags show along its bottom, and anyone can add or remove them, as on a wall of
 sticky notes. Your facilitator may give a tag a colour: ideas with that tag
-take the colour, and the word always shows with it.
+take the colour, and the word always shows with it (in the card, a dot of that
+colour sits before the tag).
 
 ### By tag
 
