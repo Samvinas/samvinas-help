@@ -30,6 +30,23 @@ instead, usually because the group will keep working together for a while.
   browser", or use your email and a password.
 - Give the **name to show to others**, then **Join the session**.
 
+## Keeping a session you joined without an account
+
+A session you joined with just the code can turn out to be worth keeping.
+Choose **Log in** from the ☰ menu while you are in it, then sign in or create
+an account. The page tells you what you added from this browser (ideas,
+votes, comments); choose **Keep this session**.
+
+- What you added becomes yours on any device, and the session is in **My
+  sessions**.
+- Nobody else learns which ideas are yours. The people running the session
+  see your name and email among its members, not what you wrote.
+- Do it in the browser you took part in: only that browser can keep what it
+  added. If you used two devices, do it on each.
+- Signing in with Google, Microsoft, Apple or GitHub is quickest. With an
+  email and a password, open the confirmation email on the same device if you
+  can, then sign in again on the session's page.
+
 ## Coming back
 
 Choose **Log in** from the menu on the join page. **My sessions** lists the
