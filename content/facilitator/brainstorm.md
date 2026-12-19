@@ -22,8 +22,9 @@ or sequence range.
 
 ## Comments
 
-Each idea has a 💬 button. People open it to read the idea's comments and add
-their own; the number beside it shows how many there are.
+Comments are in each idea's card: click an idea's text (it has a faint border)
+to open it, read its comments, and press **Add a comment**. The list shows no
+count, so it stays easy to read.
 
 - **Anyone who can add ideas can comment.** At **View**, the comments are read
   only. You can always comment, and you can delete any comment.

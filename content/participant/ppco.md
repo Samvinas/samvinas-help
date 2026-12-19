@@ -37,5 +37,5 @@ without overcomes are just complaints; this tool asks you for both.
 
 ## Comments
 
-Open an idea and press 💬 to read what people said about it, or add a comment
-of your own. Nobody's name is shown; yours say *You*.
+Open an idea and press **💬 Comments** to read what people said about it, or
+add a comment of your own. Nobody's name is shown; yours say *You*.

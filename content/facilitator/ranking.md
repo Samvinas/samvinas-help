@@ -16,8 +16,9 @@ Vote rather than the whole field.
 
 ## Comments
 
-Each idea keeps its comments as it moves through the flow: the 💬 beside it
-shows how many, and opens them. Nothing shows unless someone clicks it.
+Each idea keeps its comments as it moves through the flow. They're in the
+idea's card: click an idea's text (it has a faint border) to open it. The list
+itself shows no count, so it stays easy to read.
 Comments made in an earlier step (a Brainstorm, say) are still there.
 Switch **Comments** off on the step's Settings tab when you want people to
 focus on the task in hand; you still see any comments that exist.
