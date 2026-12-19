@@ -41,6 +41,13 @@ tags show along its bottom, and anyone can add or remove them, as on a wall of
 sticky notes. Your facilitator may give a tag a colour: ideas with that tag
 take the colour, and the word always shows with it.
 
+### By tag
+
+**List / By tag**, above the ideas, switches between one list and the ideas
+grouped under their tags, like piles of sticky notes. An idea with two tags is
+in both piles; ideas with no tag are at the end. **+ Add an idea** under a tag
+adds one already tagged. Your choice is remembered for this step.
+
 ## Ground rules for great ideas
 
 This is the **divergent** part of the process, where we widen the field of
