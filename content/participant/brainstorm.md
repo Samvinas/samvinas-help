@@ -36,9 +36,10 @@ Close the card with **×** in its corner, or press Esc.
 
 ## Tags
 
-Open an idea and add tags under **Tags**, at the bottom of its card: single
-words, separated by commas (*cost, quick-win*). A comma or Enter adds them (so
-does **+**). Tags already used in the event are one tap away. An idea's
+Open an idea: its tags are along the bottom of its card. Press **+ Add tag**
+to add some: type single words, separated by commas (*cost, quick-win*); a comma
+or Enter adds them (so does **+**). Tags already used in the event are listed
+there too, one tap each. Esc closes the list. An idea's
 tags show along its bottom, and anyone can add or remove them, as on a wall of
 sticky notes. Your facilitator may give a tag a colour: ideas with that tag
 take the colour, and the word always shows with it (in the card, a dot of that
