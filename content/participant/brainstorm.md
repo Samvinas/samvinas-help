@@ -34,12 +34,20 @@ the idea: add a twist, ask a question, connect it to another. Your own
 comments say *You*; you can edit or delete them. Nobody's name is shown.
 Close the card with **×** in its corner, or press Esc.
 
+## Sub-ideas
+
+When your facilitator has sub-ideas on, drag an idea onto another idea: the
+idea under it lights up, and when you let go it becomes a sub-idea, shown
+under that idea. On a phone, drag from the grip (⠿). To make it an idea on its
+own again, drag it back out (onto its own group, or a gap in the list), or use
+its **⋯** menu, which also has **Make it a sub-idea of…**.
+
 ## Tags
 
-Open an idea: its tags are along the bottom of its card. Press **+ Add tag**
-to add some: type single words, separated by commas (*cost, quick-win*); a comma
-or Enter adds them (so does **+**). Tags already used in the event are listed
-there too, one tap each. Esc closes the list. An idea's
+Open an idea: its tags are along the bottom of its card, with **+ Add tag**
+first. Press it to add some: type single words, separated by commas
+(*cost, quick-win*), and press Enter (or **+**); or tap a tag already used in
+the event. The list closes once a tag is added. An idea's
 tags show along its bottom, and anyone can add or remove them, as on a wall of
 sticky notes. Your facilitator may give a tag a colour: ideas with that tag
 take the colour, and the word always shows with it (in the card, a dot of that
