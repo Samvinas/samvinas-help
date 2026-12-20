@@ -13,8 +13,12 @@ flashes when a card has just gone into it.
 - **If you're watching:** the facilitator moves the cards, usually on the
   projector. Follow along and suggest where cards belong.
 - **If you can move cards:** pick a card, then choose **Put it here** on a
-  group, or start a new group with it. You can also drag cards. On a phone, tap
-  a card to see where it can go.
+  group, or start a new group with it. You can also drag cards.
+- **On a phone** you see one card from the *Not grouped yet* pile at a time
+  (each person starts at a different one). Tap the group it belongs with, or
+  **Start a new group**. **Skip for now** and **‹ Back** move you through the
+  pile; that's just for you, nobody else's view changes. To move a card that's
+  already in a group, open the group and tap the card.
 - Click a group's name to rename it, if your facilitator allows it.
 - Cards still in the *Not grouped yet* pile are fine. Not every idea has to
   join a group.
